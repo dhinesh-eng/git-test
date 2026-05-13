@@ -1,0 +1,4 @@
+let sub=(a,b)=>{
+    return a-b;
+}
+sub(5,2)
